@@ -10,7 +10,7 @@ data = {'Name': ['Alice', 'Bob', 'Charlie'],
 df = pd.DataFrame(data)
 
 # # Adding new row to df for V2
-new_row_loc = {'Name': 'GF2', 'Age': 55, 'City': 'City1'}
+new_row_loc = {'Name': 'GF3', 'Age': 95, 'City': 'City1'}
 df.loc[len(df.index)] = new_row_loc
 
 # # Adding new row to df for V3
